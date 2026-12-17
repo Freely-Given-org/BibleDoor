@@ -1,5 +1,8 @@
 # Bible Door
 
+[![Build and checks](https://github.com/Freely-Given-org/BibleDoor/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/Freely-Given-org/BibleDoor/actions/workflows/checks.yml)
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue)](https://github.com/Freely-Given-org/BibleDoor/blob/main/LICENSE)
+
 A Flutter Bible reader from [Freely-Given.org](https://Freely-Given.org), built for
 Android phones and tablets, Linux desktops, and Windows desktops. A publisher's key
 opens a Bible exported by Bible Drop Box. Downloaded books work offline.
